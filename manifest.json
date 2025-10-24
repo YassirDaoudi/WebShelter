@@ -1,0 +1,52 @@
+{
+    "manifest_version" : 2,
+    "name" : "webshelter",
+    "version" : "1.0.0",
+    "description" : "censors hate speech",
+    "icons" : {
+        "16": "images/16.png",
+        "32": "images/32.png",
+        "128": "images/128.png"
+    },
+    "background": {
+        "scripts": ["background.js"],
+        "persistent": false
+      },
+    "content_scripts" : [
+        {
+            "js" : ["script.js"],
+            "matches" : [
+                "https://www.x.com/*",
+                "https://www.twitter.com/*",
+                "https://www.twitter.com/",
+                "https://twitter.com/*",
+                "https://twitter.com/",
+                "https://twitter.com/home?lang=en",
+                "https://twitter.com/home",
+                
+                "https://www.facebook.com/*",                
+                "https://www.facebook.com/",
+                "https://facebook.com/home?lang=en",
+                "https://facebook.com/home",
+                "https://www.facebook.com/search/top/",
+                "https://www.facebook.com/search/top/*",
+
+                "https://www.instagram.com/*",                
+                "https://www.instagram.com/",
+                "https://instagram.com/home?lang=en",
+                "https://instagram.com/home",
+                "https://www.instagram.com/search/top/",
+                "https://www.instagram.com/search/top/*",
+
+                "https://www.reddit.com/*",                
+                "https://www.reddit.com/",
+                "https://reddit.com/home?lang=en",
+                "https://reddit.com/home",
+                "https://www.reddit.com/search/",
+                "https://www.reddit.com/search/*"
+
+            ]
+        }
+    ],
+    "permissions": ["activeTab"]
+}
